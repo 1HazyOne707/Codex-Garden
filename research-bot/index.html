@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#08090b">
+  <meta name="description" content="Research-Bot is a research and paper-trading system for market intelligence, opportunity discovery, risk analysis, and outcome learning.">
+  <title>Research-Bot — Market intelligence, built to be inspected</title><link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap nav">
+  <a class="brand" href="../"><span class="brand-mark">R</span><span>RESEARCH-BOT<small>Market intelligence system</small></span></a>
+  <button class="menu-toggle" aria-expanded="false" aria-label="Open navigation">Menu</button>
+  <nav class="nav-links"><a href="#system">System</a><a href="#intelligence">Intelligence</a><a href="#controls">Controls</a><a href="../tess/">Tess</a></nav>
+  <a class="nav-cta" href="../">Codex-Garden ↗</a>
+</div></header>
+<main>
+<section class="page-hero"><div class="wrap">
+  <div class="eyebrow">Codex-Garden · Project 02</div>
+  <h1>Research the signal.<br><span class="gold">Respect the risk.</span></h1>
+  <p class="lead">Research-Bot is a Python-based market research and paper-trading system. It brings together market data, event discovery, analytics, evidence-linked alerts, and outcome evaluation—while keeping live execution outside the current operating scope.</p>
+  <div class="hero-actions"><a class="button primary" href="#system">Explore the system ↘</a><a class="button" href="../tess/">How it connects to Tess ↗</a></div>
+</div></section>
+<div class="topline"></div>
+<section class="section" id="system"><div class="wrap split">
+  <div class="reveal"><div class="eyebrow">Research pipeline</div><h2 class="statement">From market observations to <span>reviewable decisions.</span></h2><p class="muted" style="font-size:13px">The system is designed to collect observations, identify events worth reviewing, evaluate opportunities, and learn from completed outcomes. A detected event is a research trigger—not a validated prediction or an instruction to trade.</p>
+    <div class="list" style="margin-top:26px">
+      <div class="list-item"><span class="list-index">01</span><div><strong>Collect</strong><p>Bring in market, macro, filing, and news observations from configurable providers.</p></div></div>
+      <div class="list-item"><span class="list-index">02</span><div><strong>Discover</strong><p>Surface price moves, volume changes, volatility regimes, correlations, and public-account events.</p></div></div>
+      <div class="list-item"><span class="list-index">03</span><div><strong>Evaluate</strong><p>Apply evidence, risk, freshness, and data-integrity checks before research is advanced.</p></div></div>
+      <div class="list-item"><span class="list-index">04</span><div><strong>Learn</strong><p>Track outcomes and evaluate candidate rules with maturity and finite-value safeguards.</p></div></div>
+    </div>
+  </div>
+  <div class="reveal">
+    <div class="terminal"><div class="terminal-bar"><i></i><i></i><i></i></div><pre><span class="dim"># research runtime · illustrative workflow</span>
+<span class="hi">market observations</span>  → event store
+        │
+        ▼
+<span class="hi">opportunity discovery</span>
+        │
+        ├── freshness & integrity gates
+        ├── volatility / volume / correlation
+        ├── filings & news metadata
+        └── public-account analytics
+        │
+        ▼
+<span class="hi">research evaluation</span>
+        │
+        ├── paper-trading review
+        ├── outcome maturity checks
+        └── walk-forward evaluation
+        │
+        ▼
+<span class="hi">inspectable results</span></pre></div>
+    <div class="metric-row"><div class="metric"><strong>Research</strong><span>Primary purpose</span></div><div class="metric"><strong>Paper</strong><span>Execution mode</span></div><div class="metric"><strong>Human</strong><span>Decision authority</span></div></div>
+  </div>
+</div></section>
+<section class="section" id="intelligence"><div class="wrap">
+  <div class="section-head reveal"><div><div class="eyebrow">Research capabilities</div><h2>Multiple lenses on<br><span class="gold">the same market.</span></h2></div><p>Adapters and analytics are developed in stages. Some providers require free credentials or remain disabled until live validation is complete.</p></div>
+  <div class="feature-grid">
+    <article class="feature reveal"><span class="tag">01 / Market data</span><h3>Cross-asset observations</h3><p>Public crypto tickers and configurable equity, macro, and market-data adapters support a broader research view.</p></article>
+    <article class="feature reveal"><span class="tag">02 / Opportunity discovery</span><h3>Events worth investigating</h3><p>Price movement, volume anomalies, volatility regimes, cross-asset correlation, and public-account activity can feed the research pipeline.</p></article>
+    <article class="feature reveal"><span class="tag">03 / Intelligence</span><h3>News and public records</h3><p>News metadata and regulatory filing observations preserve source links and timestamp uncertainty for review.</p></article>
+    <article class="feature reveal"><span class="tag">04 / Performance</span><h3>Measure outcomes honestly</h3><p>Analytics focus on realized outcomes, fees, drawdown, win rate, data coverage, and maturity—not just attractive signals.</p></article>
+    <article class="feature reveal"><span class="tag">05 / Monitoring</span><h3>Operational visibility</h3><p>The dashboard direction brings source health, event streams, market charts, research results, and delivery state into one view.</p></article>
+    <article class="feature reveal"><span class="tag">06 / Learning</span><h3>Feedback with safeguards</h3><p>Outcome review and candidate evaluation include finite-value, maturity-date, and walk-forward checks.</p></article>
+  </div>
+</div></section>
+<section class="section" id="controls"><div class="wrap split">
+  <div class="reveal"><div class="eyebrow">Safety and operating boundaries</div><p class="statement">A good research system knows what it <span>doesn't know.</span></p><p class="muted" style="font-size:13px">The current project is for research and paper trading. It is not a live brokerage execution system, and its alert thresholds are provisional review triggers rather than validated predictive signals.</p></div>
+  <div class="list reveal">
+    <div class="list-item"><span class="list-index">01</span><div><strong>No live brokerage execution</strong><p>Live execution is not enabled or represented as an available capability.</p></div></div>
+    <div class="list-item"><span class="list-index">02</span><div><strong>Provider gates are explicit</strong><p>Credential-gated sources remain disabled until configured; live data must be refreshed and validated.</p></div></div>
+    <div class="list-item"><span class="list-index">03</span><div><strong>Alerts are review prompts</strong><p>Stale observations are suppressed; event thresholds are configurable and provisional.</p></div></div>
+    <div class="list-item"><span class="list-index">04</span><div><strong>Human review stays central</strong><p>Research outputs support investigation and paper evaluation, not unattended financial decisions.</p></div></div>
+  </div>
+</div></section>
+<section class="section"><div class="wrap"><div class="callout reveal"><div><div class="eyebrow">Connected by evidence</div><h2>Research-Bot meets Tess.</h2><p>The research system can publish canonical events into a separate Tess learning bridge. That integration is designed to keep research state isolated from Tess's primary graph.</p></div><div class="hero-actions"><a class="button primary" href="../tess/">Explore Tess ↗</a><a class="button" href="../">Codex-Garden ↗</a></div></div></div></section>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><div>© <span data-year></span> Research-Bot · A Codex-Garden project</div><div class="footer-links"><a href="../">Codex-Garden</a><a href="../tess/">Codex-Tess</a></div></div></footer>
+<script src="../assets/site.js"></script>
+</body></html>
