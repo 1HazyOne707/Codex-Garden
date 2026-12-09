@@ -22,13 +22,30 @@ jobs:
           submodules: false
           persist-credentials: false
 
+      - name: Set up Bun
+        uses: oven-sh/setup-bun@v2
+
+      - name: Install Scribe dependencies
+        run: bun install --frozen-lockfile
+        working-directory: scribe
+
+      - name: Build Scribe for GitHub Pages
+        run: bun run build
+        working-directory: scribe
+
+      - name: Assemble static website
+        run: |
+          mkdir -p _site/scribe
+          rsync -a --exclude='.git/' --exclude='_site/' --exclude='/scribe/' ./ _site/
+          rsync -a scribe/.output/public/ _site/scribe/
+
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
       - name: Upload static website
         uses: actions/upload-pages-artifact@v4
         with:
-          path: .
+          path: _site
 
   deploy:
     needs: build

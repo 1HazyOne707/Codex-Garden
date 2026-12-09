@@ -82,10 +82,16 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "The Scribe" },
-      { name: "description", content: "A candlelit scribe who writes whenever the agent is at work." },
+      {
+        name: "description",
+        content: "A candlelit scribe who writes whenever the agent is at work.",
+      },
       { name: "author", content: "Lovable" },
       { property: "og:title", content: "The Scribe" },
-      { property: "og:description", content: "A candlelit scribe who writes whenever the agent is at work." },
+      {
+        property: "og:description",
+        content: "A candlelit scribe who writes whenever the agent is at work.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@Lovable" },
@@ -95,7 +101,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         rel: "stylesheet",
         href: appCss,
       },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "icon", href: "./favicon.ico", type: "image/x-icon" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
