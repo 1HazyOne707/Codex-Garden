@@ -8,7 +8,7 @@
   <style>
     :root {
       color-scheme: dark;
-      --panel-opacity: 0.68;
+      --panel-opacity: 0.18;
       --gold: #c9a96a;
     }
 
@@ -21,9 +21,6 @@
 
     body {
       min-height: 100vh;
-      padding: clamp(16px, 3vw, 42px);
-      display: grid;
-      place-items: center;
       overflow-x: hidden;
       color: #f4efe5;
       background: #08090d url("./public/scribe/scribe-scene.png") center / cover fixed no-repeat;
@@ -36,56 +33,25 @@
       inset: 0;
       z-index: 0;
       pointer-events: none;
-      background: linear-gradient(180deg, rgb(5 7 12 / 12%), rgb(5 7 12 / 38%));
-    }
-
-    .surface {
-      position: relative;
-      z-index: 1;
-      width: min(100%, 1180px);
-      min-height: min(82vh, 820px);
-      border: 1px solid rgb(201 169 106 / 38%);
-      border-radius: 18px;
-      background: rgb(8 10 15 / var(--panel-opacity));
-      -webkit-backdrop-filter: blur(7px);
-      backdrop-filter: blur(7px);
-      box-shadow: 0 24px 90px rgb(0 0 0 / 42%), inset 0 1px 0 rgb(255 255 255 / 7%);
-      display: flex;
-      flex-direction: column;
-    }
-
-    header {
-      min-height: 76px;
-      padding: 22px clamp(22px, 4vw, 48px);
-      display: flex;
-      align-items: center;
-      border-bottom: 1px solid rgb(201 169 106 / 22%);
-    }
-
-    .wordmark {
-      color: var(--gold);
-      font-size: 13px;
-      letter-spacing: .32em;
-      text-transform: uppercase;
+      background: linear-gradient(180deg, rgb(5 7 12 / 8%), rgb(5 7 12 / 24%));
     }
 
     .content-layer {
-      flex: 1;
-      min-height: 0;
+      position: relative;
+      z-index: 1;
+      min-height: 100vh;
       padding: clamp(24px, 5vw, 64px);
+      background: rgb(8 10 15 / var(--panel-opacity));
+      -webkit-backdrop-filter: blur(2px);
+      backdrop-filter: blur(2px);
     }
 
     @media (max-width: 640px) {
-      body { padding: 12px; background-attachment: scroll; }
-      .surface { min-height: calc(100vh - 24px); border-radius: 12px; }
-      header { min-height: 64px; }
+      body { background-attachment: scroll; }
     }
   </style>
 </head>
 <body>
-  <main class="surface">
-    <header><div class="wordmark">Scribe</div></header>
-    <section class="content-layer" aria-label="Scribe content"></section>
-  </main>
+  <main class="content-layer" aria-label="Scribe content"></main>
 </body>
 </html>
