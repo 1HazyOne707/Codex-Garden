@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { ScribeScene } from "@/components/scribe/ScribeScene";
+import { ScribeOverlay } from "@/components/scribe/ScribeOverlay";
 import { Button } from "@/components/ui/button";
 import type { ScribePhase } from "@/lib/scribe-cycle";
 
@@ -43,7 +44,7 @@ function Index() {
   }, []);
 
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center gap-6 bg-background px-4 py-8">
+    <main className="relative isolate flex min-h-screen flex-col items-center justify-center gap-6 bg-background px-4 py-8">
       <h1 className="sr-only">The Scribe</h1>
       <div className="w-full max-w-5xl border border-border shadow-candle">
         <ScribeScene busy={busy} onPhaseChange={setPhase} />
@@ -64,6 +65,7 @@ function Index() {
           {busy ? "Agent is working" : "Test: agent starts working"}
         </Button>
       </div>
+      <ScribeOverlay />
     </main>
   );
 }
