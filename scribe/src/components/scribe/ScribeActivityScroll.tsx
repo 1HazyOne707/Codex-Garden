@@ -73,16 +73,16 @@ export function ScribeActivityScroll() {
     <aside
       aria-label="Tess activity"
       data-testid="scribe-activity-scroll"
-      className="pointer-events-auto absolute right-3 top-3 bottom-[5.5rem] z-30 flex w-[min(17rem,43vw)] flex-col overflow-hidden rounded-sm border border-[#b99753] shadow-[0_5px_24px_#000c]"
+      className="pointer-events-auto absolute right-3 top-3 bottom-[5.5rem] z-30 flex w-[min(17rem,43vw)] flex-col overflow-hidden rounded-sm border border-[#75421f] shadow-[0_5px_24px_#000c]"
       style={{
         background:
-          "linear-gradient(90deg, #8d6d3d 0%, #e6d5ac 3%, #f0e4c8 9%, #e6d5ac 96%, #8d6d3d 100%)",
+          "linear-gradient(90deg, #2b170d 0%, #563019 3%, #704022 9%, #633719 96%, #2b170d 100%)",
       }}
     >
-      <header className="flex shrink-0 items-center gap-2 border-b border-[#a88a54] bg-gradient-to-b from-[#e8d6aa] to-[#c8ad78] px-3 py-2 text-[#392812] shadow-sm">
+      <header className="flex shrink-0 items-center gap-2 border-b border-[#81502b] bg-gradient-to-b from-[#744323] to-[#482715] px-3 py-2 text-[#e2c49a] shadow-sm">
         <ScrollText size={16} strokeWidth={1.6} />
         <span className="font-display text-[10px] font-semibold tracking-[0.2em]">TESS</span>
-        <span className="ml-auto size-1.5 rounded-full bg-[#7a5a24] shadow-[0_0_5px_#a77b29]" />
+        <span className="ml-auto size-1.5 rounded-full bg-[#b2763c] shadow-[0_0_4px_#8a5128]" />
       </header>
       <div
         ref={logRef}
@@ -90,11 +90,11 @@ export function ScribeActivityScroll() {
         aria-live="polite"
         aria-relevant="additions"
         data-testid="scribe-activity-log"
-        className="min-h-0 flex-1 overflow-y-auto px-3 py-2 font-serif text-[12px] leading-relaxed text-[#302313] [scrollbar-color:#9a7840_#dfd0ad] [scrollbar-width:thin]"
+        className="min-h-0 flex-1 overflow-y-auto px-3 py-2 font-serif text-[12px] leading-relaxed text-[#ead4b0] [scrollbar-color:#87512c_#482918] [scrollbar-width:thin]"
       >
         {entries.map((entry) => (
-          <article key={entry.id} className="border-b border-[#9b7d4c]/30 py-2 last:border-b-0">
-            <time className="mr-2 font-sans text-[9px] tracking-wide text-[#876b3f]">
+          <article key={entry.id} className="border-b border-[#c08a55]/25 py-2 last:border-b-0">
+            <time className="mr-2 font-sans text-[9px] tracking-wide text-[#c49a6b]">
               {entry.time}
             </time>
             <span>{entry.text}</span>
